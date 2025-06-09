@@ -1,1 +1,1 @@
-Welcome to the Poke wiki!!
+Welcome to the Poke wiki!!!
